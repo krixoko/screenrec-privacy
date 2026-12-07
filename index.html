@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy policy for Screen REC</title>
+  <link rel="canonical" href="https://krixoko.github.io/screenrec-privacy/">
+  <link rel="alternate" hreflang="de" href="https://krixoko.github.io/screenrec-privacy/de.html">
+  <link rel="alternate" hreflang="en" href="https://krixoko.github.io/screenrec-privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://krixoko.github.io/screenrec-privacy/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #FFFFFF;
+      --surface: #F4F4F4;
+      --fg: #111111;
+      --muted: #6B6B6B;
+      --accent: #1A4BE0;
+      --hairline: rgba(17, 17, 17, 0.12);
+      font: 17px/1.65 system-ui, -apple-system, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111111;
+        --surface: #1E1E1E;
+        --fg: #FFFFFF;
+        --muted: #9A9A9A;
+        --accent: #8FA9FF;
+        --hairline: rgba(255, 255, 255, 0.14);
+      }
+    }
+    body {
+      max-width: 46rem;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem 3rem;
+      background: var(--bg);
+      color: var(--fg);
+    }
+    nav {
+      display: flex;
+      justify-content: flex-end;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--hairline);
+      margin-bottom: 1.75rem;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    .meta { color: var(--muted); }
+    address { font-style: normal; }
+  </style>
+</head>
+<body>
+<nav><a href="de.html" hreflang="de">Deutsch</a></nav>
+<main>
+  <h1>Privacy policy for Screen REC</h1>
+  <p class="meta">Last updated 8 December 2026</p>
+
+  <h2>Controller and contact</h2>
+  <address>
+    Alex Ovcinnikov<br>
+    c/o IP-Management #6542<br>
+    Ludwig-Erhard-Straße 18<br>
+    20459 Hamburg, Germany<br>
+    <a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a>
+  </address>
+
+  <h2>Your recordings stay on your phone</h2>
+  <p>Screen REC records your screen, device audio and microphone, takes screenshots, edits videos and creates subtitles entirely on your Android device. Recordings, screenshots, edits, drafts and subtitles are saved only in Movies/Screen REC, Pictures/Screen REC or a folder you choose. Screen REC has no user account and never uploads your recordings, screenshots, audio, camera image or anything that was visible on your screen to the developer or any other server. Settings and drafts are kept in the app’s private storage.</p>
+  <p>Before every recording Android shows its own consent dialog. You can record the whole screen or, on Android 14 and newer, a single app. Android also shows a status bar indicator while the screen is shared.</p>
+
+  <h2>Permissions used on device</h2>
+  <ul>
+    <li><strong>Screen capture and foreground service (<code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code>):</strong> to record the screen after you confirm the Android consent dialog, with a notification to pause and stop.</li>
+    <li><strong>Microphone (<code>RECORD_AUDIO</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>):</strong> to record your voice and, on Android 10 and newer, the sound played by other apps (device audio). Audio is only processed while a recording runs.</li>
+    <li><strong>Camera (<code>CAMERA</code>, <code>FOREGROUND_SERVICE_CAMERA</code>):</strong> only when you switch on the facecam, to show your camera image in a bubble on screen. The camera image is not stored separately.</li>
+    <li><strong>Display over other apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> only when you use the floating controls, facecam, drawing tool or area picker.</li>
+    <li><strong>Photos, videos and audio (<code>READ_MEDIA_*</code>):</strong> to show your recordings in the library and to add clips or music in the editor.</li>
+    <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> recording controls and the message that a recording was saved.</li>
+    <li><strong>Network access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> used only by Google AdMob, Google User Messaging Platform and Google Play Billing. No recording or screenshot is ever transmitted.</li>
+  </ul>
+
+  <h2>Advertising and consent</h2>
+  <p>The free version shows one Google AdMob app-open ad when you start the app from the launcher (at most once every four hours, never on the first start and never while recording) and one adaptive banner at the bottom of the start screen, library and settings. Ads are never shown during a recording, in the editor or in the floating controls. Google may process IP addresses, approximate location, device and advertising identifiers, ad interactions and diagnostics to deliver, measure and protect ads. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.</p>
+  <p>Google User Messaging Platform asks for consent where the law requires it (Article 6(1)(a) GDPR). You can decline directly in the first dialog and change your choice at any time under <strong>Settings → Privacy options</strong>.</p>
+
+  <h2>Remove ads (one-time purchase)</h2>
+  <p>Google Play processes the optional one-time purchase <em>Remove ads</em> (<code>remove_ads</code>) through your Google Play account. Screen REC receives only the purchase confirmation needed to switch the ads off for good (Article 6(1)(b) GDPR). Payment details stay with Google. All features of the app are free with or without this purchase.</p>
+
+  <h2>Deletion, children and your rights</h2>
+  <p>You can delete recordings and screenshots in the library (they stay in the Android trash for 30 days on Android 11 and newer) or with any gallery or file app. Uninstalling the app removes its settings and drafts; recordings you saved remain in your folders until you delete them. Screen REC is not directed at children under 13.</p>
+  <p>GitHub Pages hosts this page and processes technical connection data such as IP addresses, without first-party analytics or advertising scripts. If you email the controller, your address and message are used only to answer you. Under the GDPR you have the right of access, rectification, erasure, restriction, data portability, objection and to lodge a complaint with a supervisory authority.</p>
+</main>
+</body>
+</html>

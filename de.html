@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Datenschutzerklärung für Screen REC</title>
+  <link rel="canonical" href="https://krixoko.github.io/screenrec-privacy/de.html">
+  <link rel="alternate" hreflang="de" href="https://krixoko.github.io/screenrec-privacy/de.html">
+  <link rel="alternate" hreflang="en" href="https://krixoko.github.io/screenrec-privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://krixoko.github.io/screenrec-privacy/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #FFFFFF;
+      --surface: #F4F4F4;
+      --fg: #111111;
+      --muted: #6B6B6B;
+      --accent: #1A4BE0;
+      --hairline: rgba(17, 17, 17, 0.12);
+      font: 17px/1.65 system-ui, -apple-system, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111111;
+        --surface: #1E1E1E;
+        --fg: #FFFFFF;
+        --muted: #9A9A9A;
+        --accent: #8FA9FF;
+        --hairline: rgba(255, 255, 255, 0.14);
+      }
+    }
+    body {
+      max-width: 46rem;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem 3rem;
+      background: var(--bg);
+      color: var(--fg);
+    }
+    nav {
+      display: flex;
+      justify-content: flex-end;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--hairline);
+      margin-bottom: 1.75rem;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    .meta { color: var(--muted); }
+    address { font-style: normal; }
+  </style>
+</head>
+<body>
+<nav><a href="./" hreflang="en">English</a></nav>
+<main>
+  <h1>Datenschutzerklärung für Screen REC</h1>
+  <p class="meta">Stand: 8. Dezember 2026</p>
+
+  <h2>Verantwortlicher und Kontakt</h2>
+  <address>
+    Alex Ovcinnikov<br>
+    c/o IP-Management #6542<br>
+    Ludwig-Erhard-Straße 18<br>
+    20459 Hamburg, Deutschland<br>
+    <a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a>
+  </address>
+
+  <h2>Deine Aufnahmen bleiben auf deinem Gerät</h2>
+  <p>Screen REC nimmt Bildschirm, Geräteton und Mikrofon auf, erstellt Screenshots, bearbeitet Videos und erzeugt Untertitel ausschließlich auf deinem Android-Gerät. Aufnahmen, Screenshots, Bearbeitungen, Entwürfe und Untertitel werden nur in Movies/Screen REC, Pictures/Screen REC oder einem von dir gewählten Ordner gespeichert. Screen REC hat kein Benutzerkonto und lädt weder Aufnahmen noch Screenshots, Ton, Kamerabild oder sonstige Bildschirminhalte auf einen Server des Entwicklers oder Dritter hoch. Einstellungen und Entwürfe liegen im privaten App-Speicher.</p>
+  <p>Vor jeder Aufnahme zeigt Android einen eigenen Zustimmungsdialog. Du kannst den ganzen Bildschirm oder ab Android 14 eine einzelne App aufnehmen. Während der Freigabe zeigt Android zusätzlich einen Hinweis in der Statusleiste.</p>
+
+  <h2>Verwendete Berechtigungen</h2>
+  <ul>
+    <li><strong>Bildschirmaufnahme und Vordergrunddienst (<code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code>):</strong> zum Aufnehmen des Bildschirms nach deiner Bestätigung im Android-Dialog, mit einer Benachrichtigung zum Pausieren und Beenden.</li>
+    <li><strong>Mikrofon (<code>RECORD_AUDIO</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>):</strong> für deine Stimme und ab Android 10 für den Ton anderer Apps (Geräteton). Ton wird nur während einer laufenden Aufnahme verarbeitet.</li>
+    <li><strong>Kamera (<code>CAMERA</code>, <code>FOREGROUND_SERVICE_CAMERA</code>):</strong> nur bei eingeschalteter Facecam, um dein Kamerabild in einer Blase auf dem Bildschirm zu zeigen. Das Kamerabild wird nicht separat gespeichert.</li>
+    <li><strong>Über anderen Apps einblenden (<code>SYSTEM_ALERT_WINDOW</code>):</strong> nur für schwebende Steuerung, Facecam, Zeichenwerkzeug und Bereichsauswahl.</li>
+    <li><strong>Fotos, Videos und Audio (<code>READ_MEDIA_*</code>):</strong> um deine Aufnahmen in der Mediathek zu zeigen und im Editor Clips oder Musik hinzuzufügen.</li>
+    <li><strong>Benachrichtigungen (<code>POST_NOTIFICATIONS</code>):</strong> Aufnahmesteuerung und Hinweis, dass eine Aufnahme gespeichert wurde.</li>
+    <li><strong>Netzwerkzugriff (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> ausschließlich für Google AdMob, Google User Messaging Platform und Google Play Billing. Aufnahmen und Screenshots werden niemals übertragen.</li>
+  </ul>
+
+  <h2>Werbung und Einwilligung</h2>
+  <p>Die kostenlose Version zeigt eine Google-AdMob-App-Open-Anzeige beim Start über das App-Symbol (höchstens alle vier Stunden, nie beim allerersten Start und nie während einer Aufnahme) sowie ein adaptives Banner unten auf Startseite, Mediathek und Einstellungen. Während einer Aufnahme, im Editor und in der schwebenden Steuerung erscheint nie Werbung. Google kann IP-Adressen, ungefähren Standort, Geräte- und Werbe-IDs, Interaktionen mit Anzeigen und Diagnosedaten verarbeiten, um Anzeigen auszuliefern, zu messen und vor Missbrauch zu schützen. Siehe <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a> und <a href="https://policies.google.com/technologies/partner-sites?hl=de">Datennutzung in Partner-Apps</a>.</p>
+  <p>Die Google User Messaging Platform fragt die Einwilligung ab, wo das Gesetz es verlangt (Art. 6 Abs. 1 lit. a DSGVO). Du kannst im ersten Dialog direkt ablehnen und deine Wahl jederzeit unter <strong>Einstellungen → Datenschutzoptionen</strong> ändern.</p>
+
+  <h2>Werbung entfernen (Einmalkauf)</h2>
+  <p>Google Play verarbeitet den optionalen Einmalkauf <em>Werbung entfernen</em> (<code>remove_ads</code>) über dein Google-Play-Konto. Screen REC erhält nur die Kaufbestätigung, die nötig ist, um die Werbung dauerhaft abzuschalten (Art. 6 Abs. 1 lit. b DSGVO). Zahlungsdaten bleiben bei Google. Alle Funktionen der App sind mit und ohne Kauf kostenlos.</p>
+
+  <h2>Löschung, Kinder und deine Rechte</h2>
+  <p>Aufnahmen und Screenshots kannst du in der Mediathek löschen (ab Android 11 bleiben sie 30 Tage im Android-Papierkorb) oder mit jeder Galerie- oder Datei-App. Beim Deinstallieren werden Einstellungen und Entwürfe entfernt; gespeicherte Aufnahmen bleiben in deinen Ordnern, bis du sie löschst. Screen REC richtet sich nicht an Kinder unter 13 Jahren.</p>
+  <p>GitHub Pages hostet diese Seite und verarbeitet technische Verbindungsdaten wie IP-Adressen, ohne eigene Analyse- oder Werbeskripte. Wenn du dem Verantwortlichen schreibst, werden Adresse und Nachricht nur zur Beantwortung genutzt. Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch und Beschwerde bei einer Aufsichtsbehörde.</p>
+</main>
+</body>
+</html>
