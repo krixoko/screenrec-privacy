@@ -1,94 +1,65 @@
 <!doctype html>
-<html lang="de">
+<html lang="de"  style="--h:349">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Datenschutzerklärung für Screen REC</title>
-  <link rel="canonical" href="https://krixoko.github.io/screenrec-privacy/de.html">
-  <link rel="alternate" hreflang="de" href="https://krixoko.github.io/screenrec-privacy/de.html">
-  <link rel="alternate" hreflang="en" href="https://krixoko.github.io/screenrec-privacy/">
-  <link rel="alternate" hreflang="x-default" href="https://krixoko.github.io/screenrec-privacy/">
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #FFFFFF;
-      --surface: #F4F4F4;
-      --fg: #111111;
-      --muted: #6B6B6B;
-      --accent: #1A4BE0;
-      --hairline: rgba(17, 17, 17, 0.12);
-      font: 17px/1.65 system-ui, -apple-system, sans-serif;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #111111;
-        --surface: #1E1E1E;
-        --fg: #FFFFFF;
-        --muted: #9A9A9A;
-        --accent: #8FA9FF;
-        --hairline: rgba(255, 255, 255, 0.14);
-      }
-    }
-    body {
-      max-width: 46rem;
-      margin: 2.5rem auto;
-      padding: 0 1.25rem 3rem;
-      background: var(--bg);
-      color: var(--fg);
-    }
-    nav {
-      display: flex;
-      justify-content: flex-end;
-      padding-bottom: 1rem;
-      border-bottom: 1px solid var(--hairline);
-      margin-bottom: 1.75rem;
-    }
-    a { color: var(--accent); text-underline-offset: 3px; }
-    h1, h2 { line-height: 1.25; }
-    h2 { margin-top: 2rem; font-size: 1.25rem; }
-    .meta { color: var(--muted); }
-    address { font-style: normal; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Screen REC – Screen Recorder · Datenschutzerklärung</title>
+<link rel="canonical" href="https://krixoko.github.io/screenrec-privacy/de.html">
+<link rel="alternate" hreflang="de" href="https://krixoko.github.io/screenrec-privacy/de.html">
+<link rel="alternate" hreflang="en" href="https://krixoko.github.io/screenrec-privacy/">
+<link rel="alternate" hreflang="x-default" href="https://krixoko.github.io/screenrec-privacy/">
+<link rel="icon" href="privacy-icon.png">
+<link rel="stylesheet" href="privacy.css">
 </head>
-<body>
-<nav><a href="./" hreflang="en">English</a></nav>
-<main>
-  <h1>Datenschutzerklärung für Screen REC</h1>
-  <p class="meta">Stand: 14. Dezember 2026</p>
-
-  <h2>Verantwortlicher und Kontakt</h2>
-  <address>
-    Alex Ovcinnikov<br>
-    Theodor-Fontane-Str. 28<br>
-    09127 Chemnitz, Deutschland<br>
-    <a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a>
-  </address>
-
-  <h2>Deine Aufnahmen bleiben auf deinem Gerät</h2>
-  <p>Screen REC nimmt Bildschirm, Geräteton und Mikrofon auf, erstellt Screenshots und bearbeitet Videos ausschließlich auf deinem Android-Gerät. Aufnahmen, Screenshots, Bearbeitungen und Entwürfe werden nur in Movies/Screen REC, Pictures/Screen REC oder einem von dir gewählten Ordner gespeichert. Screen REC hat kein Benutzerkonto und lädt weder Aufnahmen noch Screenshots, Ton, Kamerabild oder sonstige Bildschirminhalte auf einen Server des Entwicklers oder Dritter hoch. Profile, Albumzuordnungen, Favoriten, Titelbildpositionen, Einstellungen und Entwürfe liegen im privaten App-Speicher.</p>
-  <p>Die Mediathek zeigt nur die Dateien, die Screen REC selbst gespeichert hat. Weitere Clips, Fotos oder Musik für den Editor wählst du in der Android-Fotoauswahl oder Dateiauswahl; die App erhält nur Zugriff auf genau diese Elemente und braucht keine allgemeine Medienberechtigung.</p>
-  <p>Vor jeder Bildschirmaufnahme zeigt Android einen eigenen Zustimmungsdialog. Du kannst den ganzen Bildschirm oder ab Android 14 eine einzelne App aufnehmen. Während der Freigabe zeigt Android zusätzlich einen Hinweis in der Statusleiste.</p>
-
-  <h2>Verwendete Berechtigungen</h2>
-  <ul>
-    <li><strong>Bildschirmaufnahme und Vordergrunddienst (<code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code>):</strong> zum Aufnehmen des Bildschirms nach deiner Bestätigung im Android-Dialog, mit einer Benachrichtigung zum Pausieren und Beenden.</li>
-    <li><strong>Mikrofon (<code>RECORD_AUDIO</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>):</strong> für deine Stimme und ab Android 10 für den Ton anderer Apps (Geräteton). Du kannst zusätzlich einen fünfsekündigen Mikrofontest starten. Die Tonprobe liegt zur Wiedergabe im privaten Zwischenspeicher und wird beim Schließen des Tests oder Verlassen der App gelöscht. Nach einem Absturz entfernt die App eine verbliebene Probe beim nächsten Start. Der Editor wertet Ton lokal aus, um die Wellenform anzuzeigen und Pausen zu finden.</li>
-    <li><strong>Kamera (<code>CAMERA</code>, <code>FOREGROUND_SERVICE_CAMERA</code>):</strong> nur bei eingeschalteter Facecam, um dein Kamerabild in einer Blase auf dem Bildschirm zu zeigen. Das Kamerabild wird nicht separat gespeichert.</li>
-    <li><strong>Über anderen Apps einblenden (<code>SYSTEM_ALERT_WINDOW</code>):</strong> nur für schwebende Steuerung, Facecam, Zeichenwerkzeug und Bereichsauswahl.</li>
-    <li><strong>Benachrichtigungen (<code>POST_NOTIFICATIONS</code>):</strong> Aufnahmesteuerung und Hinweis, dass eine Aufnahme gespeichert wurde.</li>
-    <li><strong>Netzwerkzugriff (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> ausschließlich für Google AdMob, Google User Messaging Platform und Google Play Billing. Aufnahmen und Screenshots werden niemals übertragen.</li>
-  </ul>
-
-  <h2>Werbung und Einwilligung</h2>
-  <p>Die kostenlose Version zeigt eine Google-AdMob-App-Open-Anzeige beim Start über das App-Symbol (höchstens alle vier Stunden, nie beim allerersten Start und nie während einer Aufnahme) sowie ein adaptives Banner unten auf Startseite, Mediathek und Einstellungen. Während einer Aufnahme, im Editor und in der schwebenden Steuerung erscheint nie Werbung. Google kann IP-Adressen, ungefähren Standort, Geräte- und Werbe-IDs, Interaktionen mit Anzeigen und Diagnosedaten verarbeiten, um Anzeigen auszuliefern, zu messen und vor Missbrauch zu schützen. Siehe <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a> und <a href="https://policies.google.com/technologies/partner-sites?hl=de">Datennutzung in Partner-Apps</a>.</p>
-  <p>Die Google User Messaging Platform fragt die Einwilligung ab, wo das Gesetz es verlangt (Art. 6 Abs. 1 lit. a DSGVO). Du kannst im ersten Dialog direkt ablehnen und deine Wahl jederzeit unter <strong>Einstellungen → Datenschutzoptionen</strong> ändern.</p>
-
-  <h2>Werbung entfernen (Einmalkauf)</h2>
-  <p>Google Play verarbeitet den optionalen Einmalkauf <em>Werbung entfernen</em> (<code>remove_ads</code>) über dein Google-Play-Konto. Screen REC erhält nur die Kaufbestätigung, die nötig ist, um die Werbung dauerhaft abzuschalten (Art. 6 Abs. 1 lit. b DSGVO). Zahlungsdaten bleiben bei Google. Alle Funktionen der App sind mit und ohne Kauf kostenlos.</p>
-
-  <h2>Löschung, Kinder und deine Rechte</h2>
-  <p>Aufnahmen und Screenshots kannst du in der Mediathek löschen (ab Android 11 bleiben sie 30 Tage im Android-Papierkorb) oder mit jeder Galerie- oder Datei-App. Beim Deinstallieren werden Einstellungen und Entwürfe entfernt; gespeicherte Aufnahmen bleiben in deinen Ordnern, bis du sie löschst. Screen REC richtet sich nicht an Kinder unter 13 Jahren.</p>
-  <p>GitHub Pages hostet diese Seite und verarbeitet technische Verbindungsdaten wie IP-Adressen, ohne eigene Analyse- oder Werbeskripte. Wenn du dem Verantwortlichen schreibst, werden Adresse und Nachricht nur zur Beantwortung genutzt. Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch und Beschwerde bei einer Aufsichtsbehörde.</p>
-</main>
-</body>
-</html>
+<body id="top">
+<a class="skip" href="#content">Datenschutzerklärung</a>
+<header class="bar frame"><div class="brand"><img src="privacy-icon.png" width="48" height="48" alt=""><bdi>Screen REC – Screen Recorder</bdi></div><div class="switch"><span aria-current="page">DE</span><a lang="en" hreflang="en" href="index.html" aria-label="English">EN</a></div></header>
+<main id="content">
+<div class="hero"><div class="intro frame">
+<div class="stamp">Stand 15. Dezember 2026</div>
+<h1>Datenschutzerklärung</h1>
+<p>Ich erhalte keine Bildschirmaufnahmen. Videos können private Nachrichten, Bilder und Ton enthalten. Prüfe sie, bevor du sie teilst.</p>
+<svg class="seal" viewBox="0 0 300 300" fill="none" stroke="currentColor" aria-hidden="true"><rect x="90" y="90" width="120" height="120" rx="34" transform="rotate(0.0 150 150)" opacity="0.350"/><rect x="83" y="83" width="134" height="134" rx="38" transform="rotate(3.8500000000000005 150 150)" opacity="0.333"/><rect x="76" y="76" width="148" height="148" rx="42" transform="rotate(7.700000000000001 150 150)" opacity="0.316"/><rect x="69" y="69" width="162" height="162" rx="46" transform="rotate(11.55 150 150)" opacity="0.300"/><rect x="62" y="62" width="176" height="176" rx="51" transform="rotate(15.400000000000002 150 150)" opacity="0.283"/><rect x="55" y="55" width="190" height="190" rx="55" transform="rotate(19.25 150 150)" opacity="0.266"/><rect x="48" y="48" width="204" height="204" rx="59" transform="rotate(23.1 150 150)" opacity="0.249"/><rect x="41" y="41" width="218" height="218" rx="63" transform="rotate(26.950000000000003 150 150)" opacity="0.232"/><rect x="34" y="34" width="232" height="232" rx="67" transform="rotate(30.800000000000004 150 150)" opacity="0.216"/><rect x="27" y="27" width="246" height="246" rx="71" transform="rotate(34.650000000000006 150 150)" opacity="0.199"/><rect x="20" y="20" width="260" height="260" rx="75" transform="rotate(38.5 150 150)" opacity="0.182"/><rect x="13" y="13" width="274" height="274" rx="79" transform="rotate(42.35 150 150)" opacity="0.165"/><rect x="6" y="6" width="288" height="288" rx="83" transform="rotate(46.2 150 150)" opacity="0.148"/><rect x="-1" y="-1" width="302" height="302" rx="87" transform="rotate(50.050000000000004 150 150)" opacity="0.132"/><rect x="-8" y="-8" width="316" height="316" rx="91" transform="rotate(53.900000000000006 150 150)" opacity="0.115"/><rect x="-15" y="-15" width="330" height="330" rx="95" transform="rotate(57.75000000000001 150 150)" opacity="0.098"/><rect x="-22" y="-22" width="344" height="344" rx="99" transform="rotate(61.60000000000001 150 150)" opacity="0.081"/><rect x="-29" y="-29" width="358" height="358" rx="103" transform="rotate(65.45 150 150)" opacity="0.064"/><g stroke-width="4" stroke-linecap="round"><rect x="121" y="142" width="58" height="44" rx="10"/><path d="M132 141v-12a18 18 0 0 1 36 0v12m-18 20v8"/><circle cx="150" cy="161" r="2"/></g></svg>
+</div></div>
+<div class="layout frame">
+<aside><nav class="toc" aria-label="Auf dieser Seite"><div class="eyebrow">Auf dieser Seite</div><div class="links"><a href="#overview">Daten im Überblick</a><a href="#section-2">Verantwortlicher und Kontakt</a><a href="#section-3">Deine Aufnahmen bleiben auf deinem Gerät</a><a href="#section-4">Verwendete Berechtigungen</a><a href="#section-5">Werbung und Einwilligung</a><a href="#section-6">Werbung entfernen (Einmalkauf)</a><a href="#section-7">Löschung, Kinder und deine Rechte</a><a href="#section-8">Diese Seite und deine Rechte</a></div><details><summary>Auf dieser Seite</summary><div class="links"><a href="#overview">Daten im Überblick</a><a href="#section-2">Verantwortlicher und Kontakt</a><a href="#section-3">Deine Aufnahmen bleiben auf deinem Gerät</a><a href="#section-4">Verwendete Berechtigungen</a><a href="#section-5">Werbung und Einwilligung</a><a href="#section-6">Werbung entfernen (Einmalkauf)</a><a href="#section-7">Löschung, Kinder und deine Rechte</a><a href="#section-8">Diese Seite und deine Rechte</a></div></details></nav></aside>
+<article>
+<h2 id="overview">Daten im Überblick</h2><table><thead><tr><th scope="col">Daten</th><th scope="col">Zweck und Empfänger</th><th scope="col">Speicherung und Kontrolle</th></tr></thead><tbody>
+<tr><th scope="row">Bildschirm und Ton</th><td><b aria-hidden="true">Zweck und Empfänger</b>Die App zeichnet auf deinem Gerät auf und verarbeitet die gewählten Tonquellen.</td><td><b aria-hidden="true">Speicherung und Kontrolle</b>Stoppe die Aufnahme, um die Erfassung zu beenden. Lösche Videos und Kopien am Speicherort.</td></tr>
+<tr><th scope="row">Werbung</th><td><b aria-hidden="true">Zweck und Empfänger</b>Google AdMob kann IP-Adresse, Gerätekennungen und Interaktionen für Auslieferung und Messung verarbeiten.</td><td><b aria-hidden="true">Speicherung und Kontrolle</b>Über die Datenschutzoptionen kannst du deine Auswahl ändern, soweit verfügbar. Für die Speicherdauer gelten die Angaben der Anbieter.</td></tr>
+<tr><th scope="row">Kaufstatus</th><td><b aria-hidden="true">Zweck und Empfänger</b>Google Play verarbeitet die Zahlung. Die App prüft die Freischaltung.</td><td><b aria-hidden="true">Speicherung und Kontrolle</b>Der Kauf bleibt mit deinem Play-Konto verbunden, auch wenn du die App löschst.</td></tr>
+</tbody></table>
+<h2 id="section-2">Verantwortlicher und Kontakt</h2>
+<address>
+    Alex Ovcinnikov<br/>
+    Theodor-Fontane-Str. 28<br/>
+    09127 Chemnitz, Deutschland<br/>
+<a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a>
+</address>
+<h2 id="section-3">Deine Aufnahmen bleiben auf deinem Gerät</h2>
+<p>Screen REC nimmt Bildschirm, Geräteton und Mikrofon auf, erstellt Screenshots und bearbeitet Videos ausschließlich auf deinem Android-Gerät. Aufnahmen, Screenshots, Bearbeitungen und Entwürfe werden nur in Movies/Screen REC, Pictures/Screen REC oder einem von dir gewählten Ordner gespeichert. Screen REC hat kein Benutzerkonto und lädt weder Aufnahmen noch Screenshots, Ton, Kamerabild oder sonstige Bildschirminhalte auf einen Server des Entwicklers oder Dritter hoch. Profile, Albumzuordnungen, Favoriten, Titelbildpositionen, Einstellungen und Entwürfe liegen im privaten App-Speicher.</p>
+<p>Die Mediathek zeigt nur die Dateien, die Screen REC selbst gespeichert hat. Weitere Clips, Fotos oder Musik für den Editor wählst du in der Android-Fotoauswahl oder Dateiauswahl; die App erhält nur Zugriff auf genau diese Elemente und braucht keine allgemeine Medienberechtigung.</p>
+<p>Vor jeder Bildschirmaufnahme zeigt Android einen eigenen Zustimmungsdialog. Du kannst den ganzen Bildschirm oder ab Android 14 eine einzelne App aufnehmen. Während der Freigabe zeigt Android zusätzlich einen Hinweis in der Statusleiste.</p>
+<h2 id="section-4">Verwendete Berechtigungen</h2>
+<ul>
+<li><strong>Bildschirmaufnahme und Vordergrunddienst (<code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code>):</strong> zum Aufnehmen des Bildschirms nach deiner Bestätigung im Android-Dialog, mit einer Benachrichtigung zum Pausieren und Beenden.</li>
+<li><strong>Mikrofon (<code>RECORD_AUDIO</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>):</strong> für deine Stimme und ab Android 10 für den Ton anderer Apps (Geräteton). Du kannst zusätzlich einen fünfsekündigen Mikrofontest starten. Die Tonprobe liegt zur Wiedergabe im privaten Zwischenspeicher und wird beim Schließen des Tests oder Verlassen der App gelöscht. Nach einem Absturz entfernt die App eine verbliebene Probe beim nächsten Start. Der Editor wertet Ton lokal aus, um die Wellenform anzuzeigen und Pausen zu finden.</li>
+<li><strong>Kamera (<code>CAMERA</code>, <code>FOREGROUND_SERVICE_CAMERA</code>):</strong> nur bei eingeschalteter Facecam, um dein Kamerabild in einer Blase auf dem Bildschirm zu zeigen. Das Kamerabild wird nicht separat gespeichert.</li>
+<li><strong>Über anderen Apps einblenden (<code>SYSTEM_ALERT_WINDOW</code>):</strong> nur für schwebende Steuerung, Facecam, Zeichenwerkzeug und Bereichsauswahl.</li>
+<li><strong>Benachrichtigungen (<code>POST_NOTIFICATIONS</code>):</strong> Aufnahmesteuerung und Hinweis, dass eine Aufnahme gespeichert wurde.</li>
+<li><strong>Netzwerkzugriff (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> ausschließlich für Google AdMob, Google User Messaging Platform und Google Play Billing. Aufnahmen und Screenshots werden niemals übertragen.</li>
+</ul>
+<h2 id="section-5">Werbung und Einwilligung</h2>
+<p>Die kostenlose Version zeigt eine Google-AdMob-App-Open-Anzeige beim Start über das App-Symbol (höchstens alle vier Stunden, nie beim allerersten Start und nie während einer Aufnahme) sowie ein adaptives Banner unten auf Startseite, Mediathek und Einstellungen. Während einer Aufnahme, im Editor und in der schwebenden Steuerung erscheint nie Werbung. Google kann IP-Adressen, ungefähren Standort, Geräte- und Werbe-IDs, Interaktionen mit Anzeigen und Diagnosedaten verarbeiten, um Anzeigen auszuliefern, zu messen und vor Missbrauch zu schützen. Siehe <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a> und <a href="https://policies.google.com/technologies/partner-sites?hl=de">Datennutzung in Partner-Apps</a>.</p>
+<p>Die Google User Messaging Platform fragt die Einwilligung ab, wo das Gesetz es verlangt (Art. 6 Abs. 1 lit. a DSGVO). Du kannst im ersten Dialog direkt ablehnen und deine Wahl jederzeit unter <strong>Einstellungen → Datenschutzoptionen</strong> ändern.</p>
+<h2 id="section-6">Werbung entfernen (Einmalkauf)</h2>
+<p>Google Play verarbeitet den optionalen Einmalkauf <em>Werbung entfernen</em> (<code>remove_ads</code>) über dein Google-Play-Konto. Screen REC erhält nur die Kaufbestätigung, die nötig ist, um die Werbung dauerhaft abzuschalten (Art. 6 Abs. 1 lit. b DSGVO). Zahlungsdaten bleiben bei Google. Alle Funktionen der App sind mit und ohne Kauf kostenlos.</p>
+<h2 id="section-7">Löschung, Kinder und deine Rechte</h2>
+<p>Aufnahmen und Screenshots kannst du in der Mediathek löschen (ab Android 11 bleiben sie 30 Tage im Android-Papierkorb) oder mit jeder Galerie- oder Datei-App. Beim Deinstallieren werden Einstellungen und Entwürfe entfernt; gespeicherte Aufnahmen bleiben in deinen Ordnern, bis du sie löschst. Screen REC richtet sich nicht an Kinder unter 13 Jahren.</p>
+<p>GitHub Pages hostet diese Seite und verarbeitet technische Verbindungsdaten wie IP-Adressen, ohne eigene Analyse- oder Werbeskripte. Wenn du dem Verantwortlichen schreibst, werden Adresse und Nachricht nur zur Beantwortung genutzt. Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch und Beschwerde bei einer Aufsichtsbehörde.</p>
+<h2 id="section-8">Diese Seite und deine Rechte</h2><p>Wenn du mir schreibst, nutze ich deine E-Mail-Adresse und den Inhalt deiner Nachricht, um deine Anfrage zu beantworten. Sende nur die Angaben, die ich dafür brauche.</p>
+</article>
+</div></main>
+<footer class="frame bottom"><bdi>Screen REC – Screen Recorder</bdi><a href="#top">Nach oben ↑</a></footer>
+</body></html>
